@@ -1,13 +1,11 @@
-# 💫 About Me:
-### AI Engineer passionate about building practical AI solutions using Generative AI, LLMs, and intelligent automation.
+👋 About Me
+AI Engineer passionate about building practical AI solutions using Generative AI, LLMs, and intelligent automation.
 🔭 I’m currently working on AI-powered applications, RAG pipelines, and AI agents.
 👯 I’m looking to collaborate on GenAI, Agentic AI, and Open-Source AI projects.
 🤝 I’m looking for help with building scalable, production-ready AI systems.
 🌱 I’m currently learning LLMOps, MLOps, and Advanced Agentic Workflows.
 💬 Ask me about Python, RAG, LLMs, AI Agents, and Multimodal AI.
-⚡ Fun fact: I enjoy turning real-world problems into working AI-powered products..**
-
-
+⚡ Fun fact: I enjoy turning real-world problems into working AI-powered products.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/?utm_source=pwa_homescreen&__pwa=1) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jayasurya-rayavaram-8074582a3/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@UCbfNaC7mv2DfROD41gKVkzQ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rayavaramjayasurya@gmail.com) 
 
