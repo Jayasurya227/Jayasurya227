@@ -1,4 +1,5 @@
-##👋 About Me
+##👋 About Me:
+
 AI Engineer passionate about building practical AI solutions using Generative AI, LLMs, and intelligent automation.
 🔭 I’m currently working on AI-powered applications, RAG pipelines, and AI agents.
 👯 I’m looking to collaborate on GenAI, Agentic AI, and Open-Source AI projects.
