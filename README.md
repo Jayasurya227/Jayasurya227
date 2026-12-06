@@ -1,5 +1,11 @@
 # 💫 About Me:
-### 👋 About Me<br><br>AI Engineer passionate about building practical AI solutions using Generative AI, LLMs, and intelligent automation.<br><br>🔭 I’m currently working on **AI-powered applications, RAG pipelines, and AI agents.**<br><br>👯 I’m looking to collaborate on **GenAI, Agentic AI, and Open-Source AI projects.**<br><br>🤝 I’m looking for help with **building scalable, production-ready AI systems.**<br><br>🌱 I’m currently learning **LLMOps, MLOps, and Advanced Agentic Workflows.**<br><br>💬 Ask me about **Python, RAG, LLMs, AI Agents, and Multimodal AI.**<br><br>⚡ Fun fact: **I enjoy turning real-world problems into working AI-powered products.**
+### AI Engineer passionate about building practical AI solutions using Generative AI, LLMs, and intelligent automation.
+🔭 I’m currently working on AI-powered applications, RAG pipelines, and AI agents.
+👯 I’m looking to collaborate on GenAI, Agentic AI, and Open-Source AI projects.
+🤝 I’m looking for help with building scalable, production-ready AI systems.
+🌱 I’m currently learning LLMOps, MLOps, and Advanced Agentic Workflows.
+💬 Ask me about Python, RAG, LLMs, AI Agents, and Multimodal AI.
+⚡ Fun fact: I enjoy turning real-world problems into working AI-powered products..**
 
 
 ## 🌐 Socials:
